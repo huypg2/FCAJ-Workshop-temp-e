@@ -1,0 +1,21 @@
+baseURL = "/"
+languageCode = "vi-vn"
+title = "AWS Lab Portfolio"
+theme = "aws-study-theme"
+defaultContentLanguage = "vi"
+relativeURLs = true
+canonifyURLs = false
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "AWS Study Group"
+  description = "Trang tổng hợp nhật ký, bài viết, sự kiện và workshop AWS"
+  showVisitedLinks = true
+  disableBreadcrumb = false
+  disableNextPrev = false
+  themeVariant = "aws"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
